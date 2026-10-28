@@ -105,6 +105,8 @@ const GAMES = [
       { name: 'Informational', color: '#4fd1c5', apps: [
         { name: 'Armor Skills Explained', url: 'https://armoredraven17.github.io/mh3u-armor-skills-explained/',
           desc: "Every armor skill: the game's own description, then what it actually does, with the numbers." },
+        { name: 'Talisman Tables', url: 'https://armoredraven17.github.io/mh3u-talisman-tables/',
+          desc: "Every talisman each of the game's 17 talisman tables can give, and which tables can give the one you're after." },
         { name: 'Weapon Trees', url: 'https://armoredraven17.github.io/mh3u-weapon-trees/',
           desc: 'Every weapon upgrade tree, with full stats on any node.' },
       ] },
