@@ -20,6 +20,10 @@ const GAMES = [
     short: 'MHGU',
     name: 'Monster Hunter Generations Ultimate',
     groups: [
+      { name: 'Database', color: '#c792ff', apps: [
+        { name: 'MHGU LookUp', url: 'https://armoredraven17.github.io/MHGU-LookUp/',
+          desc: 'A reference for weapons, armor, skills, monsters, quests and items, read from the game itself.' },
+      ] },
       { name: 'Informational', color: '#4fd1c5', apps: [
         { name: 'Armor Skills Explained', url: 'https://armoredraven17.github.io/mhgu-armor-skills-explained/',
           desc: "Every armor skill: the game's own description, then what it actually does, with the numbers." },
