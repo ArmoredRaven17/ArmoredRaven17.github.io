@@ -21,7 +21,7 @@ const GAMES = [
     name: 'Monster Hunter Generations Ultimate',
     groups: [
       { name: 'Database', color: '#c792ff', apps: [
-        { name: 'MHGU LookUp', url: 'https://armoredraven17.github.io/MHGU-LookUp/',
+        { name: 'MHGU LookUp', url: 'https://armoredraven17.github.io/mhgu-lookup-blazor/',
           desc: 'A reference for weapons, armor, skills, monsters, quests and items, read from the game itself.' },
       ] },
       { name: 'Informational', color: '#4fd1c5', apps: [
