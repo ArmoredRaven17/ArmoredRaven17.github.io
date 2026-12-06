@@ -166,6 +166,16 @@ const GAMES = [
       ] },
     ],
   },
+  {
+    short: 'MHRise',
+    name: 'Monster Hunter Rise',
+    groups: [
+      { name: 'Viewers', mark: '**', color: '#e8a13a', apps: [
+        { name: 'Monster Viewer (WIP: Basic)', url: 'https://armoredraven17.github.io/mhrise-monster-viewer/',
+          desc: "Renders Rise and Sunbreak monsters in 3D from the game's own models, textures, motions and hit zones." },
+      ] },
+    ],
+  },
 ];
 
 function el(tag, cls, text) {
