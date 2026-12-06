@@ -156,6 +156,16 @@ const GAMES = [
       ] },
     ],
   },
+  {
+    short: 'MHW',
+    name: 'Monster Hunter World',
+    groups: [
+      { name: 'Viewers', mark: '**', color: '#e8a13a', apps: [
+        { name: 'Monster Viewer (WIP: Basic)', url: 'https://armoredraven17.github.io/mhw-monster-viewer/',
+          desc: "Renders World and Iceborne monsters in 3D from the game's own models, textures, motions and hit zones." },
+      ] },
+    ],
+  },
 ];
 
 function el(tag, cls, text) {
