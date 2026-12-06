@@ -137,6 +137,16 @@ const GAMES = [
     ],
   },
   {
+    short: 'MHTri',
+    name: 'Monster Hunter Tri',
+    groups: [
+      { name: 'Informational', color: '#4fd1c5', apps: [
+        { name: 'Charm Tables', url: 'https://armoredraven17.github.io/mhtri-charm-tables/',
+          desc: 'Every talisman a Mystery, Shining or Timeworn Charm can turn into.' },
+      ] },
+    ],
+  },
+  {
     short: 'MHFU',
     name: 'Monster Hunter Freedom Unite',
     groups: [
