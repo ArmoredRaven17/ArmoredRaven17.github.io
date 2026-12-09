@@ -155,6 +155,8 @@ const GAMES = [
           desc: 'A reference for weapons, armor, monsters, quests, items and gathering.' },
       ] },
       { name: 'Utilities', color: '#5aa9e6', apps: [
+        { name: 'Equipment Set Finder', url: 'https://armoredraven17.github.io/mhfu-equipment-set-finder/',
+          desc: 'Pick the armor skills you want and it searches every armor and decoration combination for sets that activate them.' },
         { name: 'Hunting Log', url: 'https://armoredraven17.github.io/mhfu-hunting-log/',
           desc: 'Keeps a running record of your hunts — what you were after, what you wore, who came along.' },
       ] },
