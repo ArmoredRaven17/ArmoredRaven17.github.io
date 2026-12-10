@@ -117,6 +117,8 @@ const GAMES = [
       { name: 'Utilities', color: '#5aa9e6', apps: [
         { name: 'Collection Tracker', url: 'https://armoredraven17.github.io/mh3u-collection-tracker/',
           desc: 'Tracks which weapons and armor you own, and what it costs to finish them.' },
+        { name: 'Equipment Set Finder', url: 'https://armoredraven17.github.io/mh3u-equipment-set-finder/',
+          desc: 'Pick the armor skills you want and it searches every armor, talisman and decoration combination for sets that activate them.' },
         { name: 'Hunting Log', url: 'https://armoredraven17.github.io/mh3u-hunting-log/',
           desc: 'Keeps a running record of your hunts — what you were after, what you wore, who came along.' },
       ] },
