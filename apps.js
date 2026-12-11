@@ -41,8 +41,6 @@ const GAMES = [
           desc: 'Pick the armor skills you want and it searches every armor, talisman and decoration combination for sets that activate them.' },
         { name: 'Hunting Log', url: 'https://armoredraven17.github.io/MHGU-Hunting-Log/',
           desc: 'Keeps a running record of your hunts — what you were after, what you wore, who came along.' },
-        { name: 'Set Builder', url: 'https://armoredraven17.github.io/mhgu-set-builder/',
-          desc: 'Assemble a full set by hand and see exactly which skills it activates.' },
       ] },
       { name: 'Play Augmentation', color: '#6cc46c', apps: [
         { name: 'Quest Randomizer', url: 'https://armoredraven17.github.io/MHGU-Quest-Randomizer/',
