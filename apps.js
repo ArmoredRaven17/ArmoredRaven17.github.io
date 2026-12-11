@@ -37,6 +37,8 @@ const GAMES = [
           desc: 'Tracks which weapons, armor and Palico gear you own, and what it costs to finish them.' },
         { name: 'Equipment Box', url: 'https://armoredraven17.github.io/mhgu-equipment-box/',
           desc: 'Mirrors the in-game box — 2000 hunter slots and 1000 Palico — so you can plan where things sit.' },
+        { name: 'Equipment Set Finder', url: 'https://armoredraven17.github.io/mhgu-equipment-set-finder/',
+          desc: 'Pick the armor skills you want and it searches every armor, talisman and decoration combination for sets that activate them.' },
         { name: 'Hunting Log', url: 'https://armoredraven17.github.io/MHGU-Hunting-Log/',
           desc: 'Keeps a running record of your hunts — what you were after, what you wore, who came along.' },
         { name: 'Set Builder', url: 'https://armoredraven17.github.io/mhgu-set-builder/',
@@ -86,6 +88,8 @@ const GAMES = [
       { name: 'Utilities', color: '#5aa9e6', apps: [
         { name: 'Collection Tracker', url: 'https://armoredraven17.github.io/mh4u-collection-tracker/',
           desc: 'Tracks which weapons and armor you own, and what it costs to finish them.' },
+        { name: 'Equipment Set Finder', url: 'https://armoredraven17.github.io/mh4u-equipment-set-finder/',
+          desc: 'Pick the armor skills you want and it searches every armor, talisman and decoration combination for sets that activate them.' },
         { name: 'Hunting Log', url: 'https://armoredraven17.github.io/mh4u-hunting-log/',
           desc: 'Keeps a running record of your hunts — what you were after, what you wore, who came along.' },
       ] },
